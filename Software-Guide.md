@@ -1,3 +1,7 @@
+## Raspberry Pi 3 mod B board
+
+(to be added)
+
 ## BeagleBone Blue board
 
 Official site: https://beagleboard.org/blue
