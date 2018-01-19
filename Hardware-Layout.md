@@ -1,5 +1,3 @@
-Pictures with Legend:
-
 ![front](https://raw.githubusercontent.com/wiki/chalmers-revere/opendlv.scaledcars/imgs/front.png)
 ![front](https://raw.githubusercontent.com/wiki/chalmers-revere/opendlv.scaledcars/imgs/front1.png)
 ![front](https://raw.githubusercontent.com/wiki/chalmers-revere/opendlv.scaledcars/imgs/front2.png)
