@@ -21,7 +21,7 @@ Main steps:
 
 * Either way, **make sure the board is powered off before inserting the SD card**.
 * The 12V power jack is the designated way for recharging the battery and no other external battery charger will be provided: to recharge the battery connect it to the board and connect the board to the wall socket using the provided power adapter; the board will automatically start the battery charging procedure.
-* The wires connecting the board to the battery have fragile connectors. **Do not force-pull either the connector or the wires, if they will break you will be held responsible for damaging the equipment**.
+* The wires connecting the board to the battery have fragile connectors. **Handle with care and do not force-pull either the connector or the wires, they will easily break**.
 
 ### Connect your PC to the board via Wi-Fi connection.
 
