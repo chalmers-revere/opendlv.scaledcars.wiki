@@ -1,6 +1,6 @@
 # MiniCars Wiki
 
-Hardware Layout
+[Hardware Layout](Hardware-Layout)
 
 Software Guide
 
