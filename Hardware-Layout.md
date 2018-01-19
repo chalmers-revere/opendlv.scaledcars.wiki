@@ -7,8 +7,6 @@ Pictures with Legend:
 
 
 ***
-
-
 #### Legend:
 1. BeagleBone Blue board
 2. Raspberry Pi board
