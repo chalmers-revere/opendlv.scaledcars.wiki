@@ -11,7 +11,7 @@ More to be added in the future..
 ![front](https://raw.githubusercontent.com/wiki/chalmers-revere/opendlv.scaledcars/imgs/bottom.png)
 
 ***
-#### Legend:
+#### Components Legend:
 1. BeagleBone Blue board
 2. Raspberry Pi 3 mod B board
 3. Battery [LiPo 7.4V 1200mAh 30C]
