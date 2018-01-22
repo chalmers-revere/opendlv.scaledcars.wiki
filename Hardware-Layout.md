@@ -21,3 +21,7 @@ More to be added in the future..
 7. Ultrasonic sensors (in pair: front and rear) [Devantech SRF08]
 8. Infrared sensors (in pair: left and right) [Sharp GP2Y0A41SK0F]
 9. Raspberry Pi Camera Module v2
+
+All the sensors with the exception of the camera are connected to a PCB board, and finally to the BeagleBone Blue board.
+
+The camera is instead directly connected to the Raspberry Pi board.
