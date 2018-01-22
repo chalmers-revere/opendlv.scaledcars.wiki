@@ -1,3 +1,10 @@
+Hardware layout of the miniature car. 
+
+The components are listed below, to allow the user to search for datasheets of interest.
+
+More to be added in the future..
+
+***
 ![front](https://raw.githubusercontent.com/wiki/chalmers-revere/opendlv.scaledcars/imgs/front.png)
 ![front](https://raw.githubusercontent.com/wiki/chalmers-revere/opendlv.scaledcars/imgs/front1.png)
 ![front](https://raw.githubusercontent.com/wiki/chalmers-revere/opendlv.scaledcars/imgs/front2.png)
