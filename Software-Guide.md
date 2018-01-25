@@ -1,6 +1,27 @@
 ## Raspberry Pi 3 mod B board
 
-(to be added)
+Official site: https://raspberrypi.org/
+
+Getting started Page: https://www.raspberrypi.org/forums/viewtopic.php?t=4751
+
+Main steps:
+
+### Download the latest Debian image for the Raspberry Pi board and flash it to the SD card.
+
+* The official list of Raspberry Pi OS images can be found [here](https://www.raspberrypi.org/downloads/).
+* Raspberry recommends using [Etcher](https://etcher.io/) to write images to SD cards, while the manual procedure for flashing OS images on SD cards can be found in the [Raspberry documentation](https://www.raspberrypi.org/documentation/installation/installing-images/).
+* The recommended OS is "[Raspbian Stretch with desktop](https://downloads.raspberrypi.org/raspbian_latest)".
+
+### Insert the SD card into the board and turn it on, either by 1) plugging it to a microUSB cable connected to a computer or a USB charger, or 2) powering on the ESC.
+
+* Either way, **make sure the board is powered off before inserting the SD card**.
+
+### Browse the board to enable SSH, following [this guide](https://www.raspberrypi.org/documentation/remote-access/ssh/).
+
+* Using a monitor and keyboard, enable SSH following the instruction listed at the point "2. Enable SSH" of the guide.
+* Alternatively and without the need for additional devices, SSH can be enabled following the steps at point "3. Enable SSH on a headless Raspberry Pi (add file to SD card on another machine)" of the guide.
+* Default username and password for SSH: pi / raspberry.
+
 
 ## BeagleBone Blue board
 
@@ -13,8 +34,7 @@ Main steps:
 ### Download the latest Debian image for the BeagleBone Blue board and flash it to the SD card.
 
 * The official list of BeagleBone Blue OS images can be found [here](https://beagleboard.org/latest-images).
-* BeagleBone recommends using [Etcher](https://etcher.io/) to write images to SD cards.
-* The manual procedure for flashing OS images on SD cards can be found in the [Raspberry documentation](https://www.raspberrypi.org/documentation/installation/installing-images/).
+* BeagleBone recommends using [Etcher](https://etcher.io/) to write images to SD cards, while the manual procedure for flashing OS images on SD cards can be found in the [Raspberry documentation](https://www.raspberrypi.org/documentation/installation/installing-images/).
 * The recommended OS is "Stretch IoT (non-GUI) for BeagleBone" ([Debian 9.2 2017-10-10 4GB SD IoT](https://debian.beagleboard.org/images/bone-debian-9.2-iot-armhf-2017-10-10-4gb.img.xz)).
 
 ### Insert the SD card into the board and turn it on, either by 1) plugging the 12V adapter into the barrel power jack, or 2) connecting the battery cable.
