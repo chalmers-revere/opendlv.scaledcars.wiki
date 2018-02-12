@@ -23,7 +23,8 @@ Main steps:
 * Default username and password for SSH: `pi` / `raspberry`.
 
 ### Installing needed software
-Open a terminal or ssh into the board.
+
+Open a terminal or ssh into the board, then:
 
 * Install git with the command `sudo apt-get install git`
 * Install docker with the command `curl -sSL https://get.docker.com | sh`
