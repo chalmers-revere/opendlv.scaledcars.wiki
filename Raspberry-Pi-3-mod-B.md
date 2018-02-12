@@ -20,4 +20,10 @@ Main steps:
 
 * Using a monitor and keyboard, enable SSH following the instruction listed at the point "2. Enable SSH" of the guide.
 * Alternatively and without the need for additional devices, SSH can be enabled following the steps at point "3. Enable SSH on a headless Raspberry Pi (add file to SD card on another machine)" of the guide.
-* Default username and password for SSH: pi / raspberry.
+* Default username and password for SSH: `pi` / `raspberry`.
+
+### Installing needed software
+Open a terminal or ssh into the board.
+
+* Install git with the command `sudo apt-get install git`
+* Install docker with the command `curl -sSL https://get.docker.com | sh`
