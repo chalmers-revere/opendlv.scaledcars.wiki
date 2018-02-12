@@ -20,13 +20,13 @@ Main steps:
 
 ### Connect your PC to the board via Wi-Fi connection.
 
-* By default, the board will provide a Wi-Fi access point called “BeagleBone-XXXX” when powered on (“XXXX” varies between boards).
-* The default password is “BeagleBone”.
+* By default, the board will provide a Wi-Fi access point called `BeagleBone-XXXX` when powered on (“XXXX” varies between boards).
+* The default password is `BeagleBone`.
 
 ### Browse to the board using web browsers or SSH.
 
-* According to the default Wi-Fi configuration, the board should be running a DHCP server that will provide your computer with an IP address in the 192.168.8.x range and reserve 192.168.8.1 for itself.
+* According to the default Wi-Fi configuration, the board should be running a DHCP server that will provide your computer with an IP address in the `192.168.8.x` range and reserve `192.168.8.1` for itself.
 * “Do not use Internet Explorer” according to the official guide. Use another browser instead.
-* Default username and password for SSH: debian / temppwd.
+* Default username and password for SSH: `debian` / `temppwd`.
 
 A specification document provided by element14 community is available [here](https://www.element14.com/community/servlet/JiveServlet/previewBody/84333-102-1-361908/BBBlue_Launch_Specpages.pdf).
