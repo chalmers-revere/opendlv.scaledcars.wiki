@@ -30,6 +30,7 @@ Main steps:
 * Default username and password for SSH: `debian` / `temppwd`.
 
 A specification document provided by element14 community is available [here](https://www.element14.com/community/servlet/JiveServlet/previewBody/84333-102-1-361908/BBBlue_Launch_Specpages.pdf).
+
 ### Connect to a WiFi network when logged via SSH
 
 To connect to a WiFi network once logged via SSH use the command `sudo connmanctl` and follow the steps provided [here](https://github.com/beagleboard/beaglebone-blue/wiki/Frequently-Asked-Questions-(FAQ)#How_do_I_connect_BeagleBone_Blue_to_my_own_WiFi_network)
