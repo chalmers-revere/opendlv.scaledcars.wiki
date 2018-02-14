@@ -33,7 +33,7 @@ A specification document provided by element14 community is available [here](htt
 
 ### Connect to a WiFi network via terminal
 
-To connect to a WiFi network once logged via SSH use the command `sudo connmanctl` and follow the steps provided [here](https://github.com/beagleboard/beaglebone-blue/wiki/Frequently-Asked-Questions-(FAQ)#How_do_I_connect_BeagleBone_Blue_to_my_own_WiFi_network)
+To connect to a WiFi network once logged via SSH use the command `sudo connmanctl` and follow the steps provided [here](https://github.com/beagleboard/beaglebone-blue/wiki/Frequently-Asked-Questions-(FAQ)#How_do_I_connect_BeagleBone_Blue_to_my_own_WiFi_network).
 
 Note that you can run these commands and connect to a WiFi network while being already connected to the default BeagleBone's access point.
 
