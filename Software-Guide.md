@@ -4,3 +4,6 @@
 
 [BeagleBone Blue](BeagleBone-Blue)
 
+## Software for the development process
+
+[Supporting software](Supporting-software)
