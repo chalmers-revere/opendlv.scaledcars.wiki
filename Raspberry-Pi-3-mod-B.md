@@ -30,3 +30,11 @@ Open a terminal or ssh into the board, then:
 * Install docker with the command `curl -sSL https://get.docker.com | sh`.
   * Remember to add your user to the docker group with `sudo usermod -aG docker $USER`, so you won't need super user privileges when running docker commands in the future.
 * Install docker-compose with the commands `sudo apt-get install python-pip` and `sudo pip install docker-compose`.
+
+### SSH into the BeagleBone Blue board.
+
+Once logged into the Raspberry (either via SSH or using monitor and keyboard), it is possible to use the terminal to SSH into the BeagleBone Blue. 
+
+* First, check whether the connection between the two is working. With the command `ip a` a network interface named "eth1" should be listed, which represent the USB connection among the two boards that is configured to be treated as a network interface. The "inet" field of the interface should have value "192.168.7.1/30". 
+  * If the address is not in range of 192.168.7.X it means that something is set wrongly. A simple attempt to fix the misconfiguration is to disable and re-enable the interface with the commands `sudo ip link set eth1 down` followed by `sudo ip link set eth1 up` which should take care of most -hopefully all- the problems of this kind. Check again the inet field to make sure that the interface received the correct IP address.
+* The BeagleBone Blue's IP address will be 192.168.7.2, so all is ready to SSH with the command `ssh debian@192.168.7.2`.
