@@ -22,6 +22,7 @@ Main steps:
 
 * By default, the board will provide a Wi-Fi access point called `BeagleBone-XXXX` when powered on (“XXXX” varies between boards).
 * The default password is `BeagleBone`.
+* The clients will be assigned an IP address in the range 192.168.8.X. The DHCP configuration file is found at the path `/etc/dnsmasq.d/SoftAp0`.
 
 ### Browse to the board using web browsers or SSH.
 
