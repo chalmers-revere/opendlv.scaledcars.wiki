@@ -1,6 +1,6 @@
 ### Installing needed software
 
-These steps are board-independent.
+These steps are board-independent. Note that a working internet connection is needed.
 
 Open a terminal, then:
 
