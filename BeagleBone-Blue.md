@@ -40,4 +40,4 @@ Note that you can run these commands and connect to a WiFi network while being a
 ### Browse to the Raspberry Pi board using SSH.
 
 Once you are logged in, use a terminal to SSH into the Raspberry Pi board with the command `ssh pi@192.168.7.1`. 
-The connection will use the interface "usb0", whose details can be checked with the command `ip a`. 
+The connection will use the interface "usb0", details of which can be checked with the command `ip a`. 
