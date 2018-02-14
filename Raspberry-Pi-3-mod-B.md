@@ -22,15 +22,6 @@ Main steps:
 * Alternatively and without the need for additional devices, SSH can be enabled following the steps at point "3. Enable SSH on a headless Raspberry Pi (add file to SD card on another machine)" of the guide.
 * Default username and password for SSH: `pi` / `raspberry`.
 
-### Installing needed software
-
-Open a terminal or ssh into the board, then:
-
-* Install git with the command `sudo apt-get install git`.
-* Install docker with the command `curl -sSL https://get.docker.com | sh`.
-  * Remember to add your user to the docker group with `sudo usermod -aG docker $USER`, so you won't need super user privileges when running docker commands in the future.
-* Install docker-compose with the commands `sudo apt-get install python-pip` and `sudo pip install docker-compose`.
-
 ### SSH into the BeagleBone Blue board.
 
 Once logged into the Raspberry (either via SSH or using monitor and keyboard), it is possible to use the terminal to SSH into the BeagleBone Blue. 
