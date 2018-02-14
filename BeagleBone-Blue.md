@@ -35,6 +35,6 @@ A specification document provided by element14 community is available [here](htt
 
 Once you are logged in, use a terminal to SSH into the Raspberry Pi board with the command `ssh pi@192.168.7.1`. 
 
-### Connect to a WiFi network
+### Connect to a WiFi network when logged via SSH
 
 To connect to a WiFi network once logged via SSH use the command `sudo connmanctl` and follow the steps provided [here](https://github.com/beagleboard/beaglebone-blue/wiki/Frequently-Asked-Questions-(FAQ)#How_do_I_connect_BeagleBone_Blue_to_my_own_WiFi_network)
