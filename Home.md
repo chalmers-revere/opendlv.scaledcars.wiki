@@ -1,4 +1,4 @@
-# MiniCars Wiki
+# ScaledCars Wiki
 
 [Hardware Layout](Hardware-Layout)
 
