@@ -30,3 +30,7 @@ Main steps:
 * Default username and password for SSH: `debian` / `temppwd`.
 
 A specification document provided by element14 community is available [here](https://www.element14.com/community/servlet/JiveServlet/previewBody/84333-102-1-361908/BBBlue_Launch_Specpages.pdf).
+
+### Browse to the Raspberry Pi board using SSH.
+
+Once you are logged in, use a terminal to SSH into the Raspberry Pi board with the command `ssh pi@192.168.7.1`. 
