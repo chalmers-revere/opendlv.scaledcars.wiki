@@ -17,10 +17,13 @@ The components are listed below, to allow the user to search for datasheets of i
 4. Electronic Speed Control (ESC) unit [SKYRC Cheetah 60A Brushless ESC]
 5. Steering servo [Hitec Midi-Servo HS-5245MG]
 6. Motor [SKYRC Cheetah Brushless ESC]
-7. Ultrasonic sensors (in pair: front and rear) [Devantech SRF08]
-8. Infrared sensors (in pair: left and right) [Sharp GP2Y0A41SK0F]
+7. Ultrasonic sensors (front and rear) [Devantech SRF08]
+8. Infrared sensors (left and right) [Sharp GP2Y0A41SK0F]
 9. Raspberry Pi Camera Module v2
 
 All the sensors with the exception of the camera are connected to a small PCB board, and finally to the BeagleBone Blue board.
 
 The camera is instead directly connected to the Raspberry Pi board.
+
+The two boards are connected by a USB cable, which is treated by both boards as a standard network connection.
+Both boards are also wireless-ready: in particular, the Raspberry Pi has WiFi capabilities, while the BeagleBone Blue has both WiFi and Bluetooth connectivity.
