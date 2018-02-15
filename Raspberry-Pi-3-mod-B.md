@@ -35,4 +35,4 @@ Once logged into the Raspberry (either via SSH or using monitor and keyboard), i
 * Enable the camera interface by running `sudo raspi-config` and going to "Interfacing Options -> Camera" (rebooting may be necessary, but the setting will be remembered in the future).
 * Test that the camera works as expected with the command `raspistill -o test.jpg`. This will show the camera feed for few seconds and then snap a picture, saving it in the working directory as "test.jpg".
 * Add a video device with the command `sudo modprobe bcm2835-v4l2`. The device should appear as `/dev/video0` and it will be needed by the OpenDaVINCI software stack.
-  * This setting will be lost on every reboot. To make it permanent, append `bcm2835-v4l2` as a new line in the system file `/etc/modules` and reboot.
+  * This setting will be lost at every reboot. To make it permanent, append `bcm2835-v4l2` as a new line in the system file `/etc/modules` and reboot.
