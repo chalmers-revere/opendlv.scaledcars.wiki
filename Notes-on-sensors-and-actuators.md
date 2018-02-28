@@ -15,7 +15,7 @@ Download or copy the [devantech_change_addr.cpp](https://github.com/chalmers-rev
 
 Check the address with the `i2cdetect -r 1` command as before, and the address should now be changed to `0x71`.
 
-Plug in the other sensor and run `i2cdetect -r 1` again to verify that the table contains two different addresses.
+Plug in the other sensor and run `i2cdetect -r 1` again to verify that the table contains two different addresses, now identifying the two different sensors.
 
 For additional details on the command and the ultrasonic board LED, refer to its
 [datasheet](https://www.robot-electronics.co.uk/htm/srf08tech.html) or [use a search engine](http://lmgtfy.com/?q=srf08+i2c).
