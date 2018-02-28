@@ -11,13 +11,11 @@ To do so SSH into the Beaglebone board, then run the following command to check 
 A single "70" should appear in the hexadecimal address table, meaning that it is the address of both ultrasonic sensors (if two addresses are shown then the sensors are ready to go without further operations).
 Unplug one of the two sensors and run the same command again: the `0x70` should still be there, which needs to be reassigned to another address.
 
-Download the file `devantech_change_addr.cpp` (available soon) and compile it with the command `g++ --std=c++11 -o dev_ch_addr devantech_change_addr.cpp`
+Download the file `devantech_change_addr.cpp` (available soon) and compile it with the command `g++ --std=c++11 -o dev_ch_addr devantech_change_addr.cpp`, then run the resulting binary with the following arguments `./dev_ch_addr 1 0x70 0x71`
 
-Then run the binary with the following arguments:
-`./dev_ch_addr 1 0x70 0x71`
 Check the address with the `i2cdetect -r 1` command as before, and the address should now be changed to `0x71`.
 
-Plug in the other sensor and run `i2cdetect -r 1` again, the table should contain two different addresses now.
+Plug in the other sensor and run `i2cdetect -r 1` again to verify that the table contains two different addresses.
 
-(For additional details on the command and the ultrasonic board LED, refer to:
-https://www.robot-electronics.co.uk/htm/srf08tech.html)
+For additional details on the command and the ultrasonic board LED, refer to its
+[datasheet](https://www.robot-electronics.co.uk/htm/srf08tech.html) or [use a search engine](http://lmgtfy.com/?q=srf08+i2c).
