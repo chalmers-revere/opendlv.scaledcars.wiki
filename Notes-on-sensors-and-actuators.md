@@ -11,7 +11,7 @@ To do so SSH into the Beaglebone board, then run the following command to check 
 A single "70" should appear in the hexadecimal address table, meaning that it is the address of both ultrasonic sensors (if two addresses are shown then the sensors are ready to go without further operations).
 Unplug one of the two sensors and run the same command again: the `0x70` should still be there, which needs to be reassigned to another address.
 
-Download and compile the file `devantech_change_addr.cpp` (available soon) with the command `g++ --std=c++11 -o dev_ch_addr devantech_change_addr.cpp`
+Download the file `devantech_change_addr.cpp` (available soon) and compile it with the command `g++ --std=c++11 -o dev_ch_addr devantech_change_addr.cpp`
 
 Then run the binary with the following arguments:
 `./dev_ch_addr 1 0x70 0x71`
