@@ -31,6 +31,7 @@ A specification document provided by element14 community is available [here](htt
 ### Test connection and functionalities
 
 To verify that you have successfully connected your PC to the board, you could run '$ rc_blink' and to see if the red and green LEDs on the board blink alternatively.
+
 A series of executables named after 'rc_xxx' are provided as Robotics Cape Library, and could be found in '/usr/bin' directory. Details are available [here](http://www.strawsondesign.com/#!manual-install).
 
 ### Connect to a WiFi network via terminal
