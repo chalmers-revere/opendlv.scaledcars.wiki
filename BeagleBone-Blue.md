@@ -28,6 +28,11 @@ Main steps:
 
 A specification document provided by element14 community is available [here](https://www.element14.com/community/servlet/JiveServlet/previewBody/84333-102-1-361908/BBBlue_Launch_Specpages.pdf).
 
+### Test connection and functionalities
+
+To verify that you have successfully connected your PC to the board, you could run '$ rc_blink' and to see if the red and green LEDs on the board blink alternatively.
+A series of executables named after 'rc_xxx' are provided as Robotics Cape Library, and could be found in '/usr/bin' directory. Details are available [here](http://www.strawsondesign.com/#!manual-install).
+
 ### Connect to a WiFi network via terminal
 
 To connect to a WiFi network once logged via SSH use the command `sudo connmanctl` and follow the steps provided [here](https://github.com/beagleboard/beaglebone-blue/wiki/Frequently-Asked-Questions-(FAQ)#How_do_I_connect_BeagleBone_Blue_to_my_own_WiFi_network).
@@ -38,3 +43,6 @@ Note that these commands can be run to connect to a WiFi network while being alr
 
 Once logged in, use a terminal to SSH into the Raspberry Pi board with the command `ssh pi@192.168.7.1`. 
 The connection will use the interface `usb0`, details of which can be checked with the command `ip a` or `ifconfig usb0`. 
+
+
+
