@@ -18,4 +18,5 @@ The APIs as well as a simple tutorial User Manual could be found here: http://ww
 * Regarding to the Ultrasound sensors, which are connected to the I2C Bus on the vehicle, the expected way of reading the data from these sensors is using rc_i2c_read_XXX() functions, the details of which could be referred here: http://www.strawsondesign.com/#!manual-i2c. 
   * NOTICE (again): You need to change the physical address of one of the two Ultrasound sensors in order to achieve the correct functionality. Please refer to the wiki page https://github.com/chalmers-revere/opendlv.scaledcars/wiki/Notes-on-sensors-and-actuators.
 
-* The source code of the APIs mentioned above could be found here: https://github.com/StrawsonDesign/Robotics_Cape_Installer. (Obviously it is not necessary to fork or clone it on your vehicles. You only need to regard it as a reference when doing your development on the cars. )
+* The source code of the APIs mentioned above could be found here: https://github.com/StrawsonDesign/Robotics_Cape_Installer. 
+  * In case you would like to cross-compile your Docker image, please note that the APIs are currently only functional on Debian Jessie. In other words, the builder in your Dockerfile should be indicated as "pipill/armhf-debian:jessie".
