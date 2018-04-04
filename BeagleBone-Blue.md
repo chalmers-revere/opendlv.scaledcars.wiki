@@ -11,7 +11,7 @@ Main steps:
 * Download the latest Debian image for the BeagleBone Blue board and flash it to the SD card.
 * The official list of BeagleBone Blue OS images can be found [here](https://beagleboard.org/latest-images).
 * BeagleBone recommends using [Etcher](https://etcher.io/) to write images to SD cards, while the manual procedure for flashing OS images on SD cards can be found in the [Raspberry documentation](https://www.raspberrypi.org/documentation/installation/installing-images/).
-* The recommended OS is "Stretch IoT (non-GUI) for BeagleBone" ([Debian 9.2 2017-10-10 4GB SD IoT](https://debian.beagleboard.org/images/bone-debian-9.2-iot-armhf-2017-10-10-4gb.img.xz)).
+* The recommended OS is "Stretch IoT (non-GUI) for BeagleBone" ([Debian 9.2 2017-10-10 4GB SD IoT](https://debian.beagleboard.org/images/bone-debian-9.2-iot-armhf-2017-10-10-4gb.img.xz)). **HOWEVER** the APIs of the sensors, IMU, etc. provided by Robotics Cape (see [here](https://github.com/chalmers-revere/opendlv.scaledcars/wiki/Supporting-software)) are currently compatible with only Debian **Jessie**, which is also provided by BeagleBone as [Debian 8.7 2017-03-19 4GB SD IoT](https://debian.beagleboard.org/images/bone-debian-8.7-iot-armhf-2017-03-19-4gb.img.xz).
 * The official steps to follow to flash the firmware to the board can be found [here](https://github.com/beagleboard/beaglebone-blue/wiki/Flashing-firmware).
   * **Make sure the board is powered off before inserting the SD card**.
 
